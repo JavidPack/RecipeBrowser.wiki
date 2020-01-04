@@ -1,4 +1,4 @@
-# Modded Item Filter Support
+# Modded Item Category and Filter Support
 RecipeBrowser provides `Mod.Call` functionality to allow modders to provide additional filters and categories to the Recipe Browser menus. `Mod.Call` allows for mods you communicate with each other and cooperate, more info on `Mod.Call` can be learned from the [tModLoader wiki](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content#call-aka-modcall-intermediate). The most common reason to want to integrate with Recipe Browser is for adding support for your Weapon class. This guide will go through each `Mod.Call` pattern and corresponding arguments in detail below.
 
 # Mod.Calls
