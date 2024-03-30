@@ -29,6 +29,7 @@ Yet to be implemented.
 ### AddItemCategory -- Adding a Weapon Class
 Here is a complete example of how to get your boss in the boss log:
 ```cs
+// In "public class RecipeBrowserIntegrationSystem : ModSystem". If running from the Mod class, change "Mod.Assets" to "this.Assets"
 public override void PostSetupContent() {
 	Mod mod = ModLoader.GetMod("RecipeBrowser");
 	if (mod != null && !Main.dedServ) {
