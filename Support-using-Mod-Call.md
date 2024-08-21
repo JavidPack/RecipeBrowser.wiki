@@ -16,7 +16,7 @@ Adds an item category with the given `SortName` displayed on hover. If `Parent` 
 
 ### AddItemFilter
 `"AddItemFilter", string FilterName, string Parent, Asset<Texture2D> Icon, Predicate<Item> passesFilter`    
-Adds an item filter. The parameters work the same as `AddItemCategory`, but `Parent` is currently unused.
+Adds an item filter. The parameters work the same as `AddItemCategory`. The `Parent` parameter refers to a category or sub-category name.
 
 > [!NOTE]
 > `Icon` can technically be a `Texture2D`, and had to be prior to v0.10.5, but `Asset<Texture2D>` is preferred because the textures can load more efficiently, speeding up mod load times. See the [tModLoader wiki page on Asset](https://github.com/tModLoader/tModLoader/wiki/Assets) for more information.
