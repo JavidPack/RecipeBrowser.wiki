@@ -9,7 +9,7 @@ These `Mod.Call` patterns are the currently available patterns.
 
 ### AddItemCategory
 `"AddItemCategory", string SortName, string Parent, Asset<Texture2D> Icon, Predicate<Item> belongs`    
-Adds an item category with the given `SortName` displayed on hover. If `Parent` is null or empty, the category will be added to the top row of the Recipe Browser category and filter UI. If `Parent` matches an existing category, this category will be a sub-category. Existing categories can be found on [SharedUI.cs](https://github.com/JavidPack/RecipeBrowser/blob/master/SharedUI.cs#L380). `Icon` should be a 24x24 icon in a similar style to the existing icons. This `Icon` is the image used for the button the user can click on. `belongs` should return true is the provided `Item` belongs to the category. 
+Adds an item category with the given `SortName` displayed on hover. If `Parent` is null or empty, the category will be added to the top row of the Recipe Browser category and filter UI. If `Parent` matches an existing category, this category will be a sub-category. Existing categories can be found on [SharedUI.cs](https://github.com/JavidPack/RecipeBrowser/blob/1.4/SharedUI.cs#L380). `Icon` should be a 24x24 icon in a similar style to the existing icons. This `Icon` is the image used for the button the user can click on. `belongs` should return true is the provided `Item` belongs to the category. 
 
 > [!NOTE]
 > `Icon` can technically be a `Texture2D`, and had to be prior to v0.10.5, but `Asset<Texture2D>` is preferred because the textures can load more efficiently, speeding up mod load times. See the [tModLoader wiki page on Asset](https://github.com/tModLoader/tModLoader/wiki/Assets) for more information.
